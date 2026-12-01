@@ -5,13 +5,13 @@ Checking out V this year!
 Plain V, version `0.5.2`, no dependencies, parallel processing if and when useful.
 
 ```plain
-Usage: v run <task> <input>
+Usage: v run main.v <task> <input>
  <task>     Day number (two digits) plus part ('a' or 'b')
  <input>    Input file base name, e.g. 'input' or 'sample'
-Example: v run 01a sample
+Example: v main.v run 01a sample
 ```
 
-For profiling (i.e., measuring the execution time), add the `--profile` argument, and use the `-prod` compiler flag, e.g. `v -prod run 01a input --profile`.
+For profiling (i.e., measuring the execution time), add the `--profile` argument, and use the `-prod` compiler flag, e.g. `v -prod run main.v 01a input --profile`.
 
 # Results
 
@@ -19,15 +19,15 @@ The table below shows the average core runtime of each solution, recorded over a
 
 | Day  | Part A (μs) | Part B (μs) |
 | :--: | ----------: | ----------: |
-|  01  |            |           |
-|  02  |             |           |
-|  03  |            |          |
-|  04  |           |          |
-|  05  |           |           |
-|  06  |           |           |
-|  07  |           |          |
-|  08  |        |       |
-|  09  |           |        |
-|  10  |        |      |
-|  11  |          |          |
+|  01  |         100 |         101 |
+|  02  |             |             |
+|  03  |             |             |
+|  04  |             |             |
+|  05  |             |             |
+|  06  |             |             |
+|  07  |             |             |
+|  08  |             |             |
+|  09  |             |             |
+|  10  |             |             |
+|  11  |             |             |
 |  12  |             |             |
