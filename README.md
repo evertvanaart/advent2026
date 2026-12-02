@@ -20,7 +20,7 @@ The table below shows the average core runtime of each solution, recorded over a
 | Day  | Part A (μs) | Part B (μs) |
 | :--: | ----------: | ----------: |
 |  01  |         100 |         101 |
-|  02  |             |             |
+|  02  |          10 |          11 |
 |  03  |             |             |
 |  04  |             |             |
 |  05  |             |             |
