@@ -23,7 +23,7 @@ The table below shows the average core runtime of each solution, recorded over a
 |  02  |          10 |          11 |
 |  03  |         122 |       3,133 |
 |  04  |         332 |       3,458 |
-|  05  |             |             |
+|  05  |          14 |       2,112 |
 |  06  |             |             |
 |  07  |             |             |
 |  08  |             |             |
